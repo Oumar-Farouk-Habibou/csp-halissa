@@ -153,7 +153,6 @@ export const admission = {
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },     // ← à remplacer
         { label: 'Scolarité annuelle', amount: '000 000 FCFA' },     // ← à remplacer
-        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
       ],
       total: '000 000 FCFA'
     },
@@ -165,7 +164,6 @@ export const admission = {
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },
         { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
-        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
       ],
       total: '000 000 FCFA'
     },
@@ -179,7 +177,6 @@ export const admission = {
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },
         { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
-        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
       ],
       total: '000 000 FCFA'
     },
@@ -193,7 +190,6 @@ export const admission = {
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },
         { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
-        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
       ],
       total: '000 000 FCFA'
     }
