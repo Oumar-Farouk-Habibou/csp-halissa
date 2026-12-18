@@ -301,3 +301,46 @@ blockquote { margin: 0 0 20px; padding-left: 22px; border-left: 4px solid var(--
 .brand-logo img { height: auto; margin-top: -2.5%; }
 
 .blob { display: none; }
+
+/* ---------- Admission ---------- */
+.admission { background: #fff; }
+.adm-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 24px; }
+.adm-card { background: var(--cream); border-radius: var(--radius); padding: clamp(24px, 3vw, 38px); border-top: 6px solid var(--tc); }
+.adm-card h3 { display: flex; align-items: center; gap: 12px; font-size: 1.4rem; margin-bottom: 14px; }
+.adm-ico { width: 42px; height: 42px; border-radius: 12px; background: #fff; display: grid; place-items: center; font-size: 1.2rem; box-shadow: 0 6px 16px -8px rgba(20, 33, 61, .4); }
+.doc-list li { position: relative; padding: 12px 0 12px 40px; border-bottom: 1px dashed rgba(20, 33, 61, .15); font-weight: 600; font-size: .95rem; }
+.doc-list li:last-child { border-bottom: 0; }
+.doc-list li::before { content: '✓'; position: absolute; left: 0; top: 12px; width: 24px; height: 24px; border-radius: 50%; background: var(--tc); color: #fff; display: grid; place-items: center; font-size: .75rem; }
+.fee-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px dashed rgba(20, 33, 61, .15); font-weight: 600; font-size: .95rem; }
+.fee-list li b { color: var(--navy); white-space: nowrap; font-size: 1.05rem; }
+.fee-total { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-top: 20px; background: var(--navy); color: #fff; border-radius: 16px; padding: 18px 20px; font-weight: 700; }
+.fee-total strong { color: var(--gold); font-size: 1.2rem; white-space: nowrap; }
+.adm-card .btn { margin-top: 22px; }
+.pay-title { text-align: center; font-size: clamp(1.5rem, 3vw, 2rem); margin: 64px 0 28px; }
+.pay-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.pay-card { background: #fff; border: 1px solid rgba(20, 33, 61, .1); border-radius: var(--radius); padding: 28px 22px; text-align: center; box-shadow: 0 14px 40px -26px rgba(20, 33, 61, .45); transition: transform .3s; }
+.pay-card:hover { transform: translateY(-6px); }
+.pay-card h4 { font-size: 1.1rem; margin-bottom: 6px; }
+.pay-card p { margin: 0; color: var(--muted); font-size: .93rem; }
+.adm-note { text-align: center; color: var(--muted); font-size: .88rem; margin: 28px auto 0; max-width: 640px; }
+@media (max-width: 980px) { .adm-grid { grid-template-columns: 1fr; } .pay-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .pay-grid { grid-template-columns: 1fr; } }
+
+/* Menu : place pour 7 liens sur ordinateur */
+@media (min-width: 981px) and (max-width: 1240px) {
+  .nav { gap: 16px; font-size: .88rem; }
+  .nav-cta { padding: .6rem 1rem; }
+}
+
+/* ---------- Témoignages ---------- */
+.testi { background: var(--cream); }
+.testi-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.testi-card { position: relative; margin: 0; background: #fff; border-radius: var(--radius); padding: 44px 30px 30px; box-shadow: 0 14px 40px -24px rgba(20, 33, 61, .45); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
+.testi-card::before { content: '“'; position: absolute; top: 6px; left: 24px; font-family: var(--serif); font-size: 5rem; line-height: 1; color: var(--gold); }
+.testi-card blockquote { margin: 0; padding: 0; border: 0; font-size: 1rem; line-height: 1.75; color: var(--ink); }
+.testi-card figcaption { display: flex; align-items: center; gap: 14px; }
+.testi-card figcaption > span:last-child { display: flex; flex-direction: column; }
+.testi-card small { color: var(--muted); font-size: .82rem; }
+.avatar { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--gold); color: var(--navy); font-weight: 800; display: grid; place-items: center; font-size: 1.1rem; }
+@media (max-width: 980px) { .testi-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .testi-grid { grid-template-columns: 1fr; } }

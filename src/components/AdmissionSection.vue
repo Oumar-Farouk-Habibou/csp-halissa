@@ -1,0 +1,66 @@
+<script setup>
+import { ref, computed } from 'vue'
+import { cycles, admission } from '../data/school'
+import { form } from '../store'
+
+const tab = ref(0)
+const cycle = computed(() => cycles[tab.value])
+const info = computed(() => admission.cycles[cycle.value.id])
+const documents = computed(() => [...admission.commonDocs, ...info.value.docs])
+</script>
+
+<template>
+  <section id="admission" class="section admission">
+    <div class="container">
+      <div class="head center">
+        <span v-reveal class="eyebrow">Admission {{ admission.year }}</span>
+        <h2 v-reveal>Pièces à fournir et frais de scolarité</h2>
+        <p v-reveal>Choisissez le cycle de votre enfant pour connaître les documents à préparer et les frais à prévoir.</p>
+      </div>
+
+      <div v-reveal class="tabs">
+        <button
+          v-for="(c, i) in cycles" :key="c.id"
+          :class="{ active: tab === i }" :style="{ '--tc': c.color }"
+          @click="tab = i"
+        >
+          <span class="dot"></span>{{ c.name }}
+        </button>
+      </div>
+
+      <transition name="fade" mode="out-in">
+        <div :key="cycle.id" class="adm-grid" :style="{ '--tc': cycle.color }">
+          <div class="adm-card">
+            <h3><span class="adm-ico">📄</span>Pièces à fournir</h3>
+            <ul class="doc-list">
+              <li v-for="d in documents" :key="d">{{ d }}</li>
+            </ul>
+          </div>
+
+          <div class="adm-card">
+            <h3><span class="adm-ico">💰</span>Frais de scolarité</h3>
+            <ul class="fee-list">
+              <li v-for="f in info.fees" :key="f.label">
+                <span>{{ f.label }}</span><b>{{ f.amount }}</b>
+              </li>
+            </ul>
+            <div class="fee-total"><span>Total à prévoir</span><strong>{{ info.total }}</strong></div>
+            <a href="#inscription" class="btn btn-navy block" @click="form.level = cycle.name">
+              Pré-inscrire en {{ cycle.name }}
+            </a>
+          </div>
+        </div>
+      </transition>
+
+      <h3 v-reveal class="pay-title">Modalités de paiement</h3>
+      <div class="pay-grid">
+        <div v-for="p in admission.payment" :key="p.title" v-reveal class="pay-card">
+          <div class="c-ico">{{ p.emoji }}</div>
+          <h4>{{ p.title }}</h4>
+          <p>{{ p.text }}</p>
+        </div>
+      </div>
+      <p class="adm-note">{{ admission.note }}</p>
+    </div>
+  </section>
+</template>

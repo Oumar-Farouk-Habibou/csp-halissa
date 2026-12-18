@@ -19,6 +19,7 @@ export const navLinks = [
   { href: '#hymne', label: 'Hymne' },
   { href: '#galerie', label: 'Galerie' },
   { href: '#actualites', label: 'Actualités' },
+  { href: '#admission', label: 'Admission' },
   { href: '#contact', label: 'Contact' }
 ]
 
@@ -136,3 +137,79 @@ export const anthem = {
     ]
   ]
 }
+
+/* Admission : pièces à fournir, frais de scolarité, modalités de paiement */
+export const admission = {
+  year: '2026-2027', // ← année scolaire
+  commonDocs: [
+    "Fiche d'inscription remplie et signée (remise par l'école)",
+    "Extrait d'acte de naissance (ou jugement supplétif) de l'élève",
+    "4 photos d'identité récentes",
+    "Photocopie de la pièce d'identité du parent ou tuteur"
+  ],
+  cycles: {
+    maternelle: {
+      docs: ['Carnet de vaccination à jour', "Certificat médical d'aptitude"],
+      fees: [
+        { label: "Frais d'inscription", amount: '00 000 FCFA' },     // ← à remplacer
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },     // ← à remplacer
+        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
+      ],
+      total: '000 000 FCFA'
+    },
+    primaire: {
+      docs: [
+        "Certificat de scolarité ou bulletins de l'année précédente",
+        "Certificat de radiation (si l'élève vient d'une autre école)"
+      ],
+      fees: [
+        { label: "Frais d'inscription", amount: '00 000 FCFA' },
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
+        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
+      ],
+      total: '000 000 FCFA'
+    },
+    college: {
+      docs: [
+        "CFEPD (attestation ou diplôme) pour l'entrée en 6e",
+        "Bulletins de notes de l'année précédente",
+        'Certificat de radiation (en cas de transfert)',
+        'Décision de passage ou d’orientation'
+      ],
+      fees: [
+        { label: "Frais d'inscription", amount: '00 000 FCFA' },
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
+        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
+      ],
+      total: '000 000 FCFA'
+    },
+    lycee: {
+      docs: [
+        "BEPC (attestation ou diplôme) pour l'entrée en 2nde",
+        'Relevés de notes ou bulletins de l’année précédente',
+        'Certificat de radiation (en cas de transfert)',
+        "Décision d'orientation"
+      ],
+      fees: [
+        { label: "Frais d'inscription", amount: '00 000 FCFA' },
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
+        { label: 'Frais annexes (assurance, fournitures…)', amount: '00 000 FCFA' }
+      ],
+      total: '000 000 FCFA'
+    }
+  },
+  payment: [
+    { emoji: '💵', title: 'Espèces', text: "Au secrétariat de l'école, contre reçu officiel." },          // ← à adapter
+    { emoji: '🏦', title: 'Virement bancaire', text: 'Banque : … · N° de compte : …' },                          // ← à adapter
+    { emoji: '🗓️', title: 'Paiement échelonné', text: 'Scolarité payable en plusieurs tranches, à convenir avec la direction.' }
+  ],
+  note: "Montants et modalités donnés à titre indicatif pour l'année scolaire 2026-2027. Pour toute précision, contactez le secrétariat."
+}
+
+/* Témoignages : remplacer par de vrais avis (avec l'accord des personnes).
+   Liste vide [] = la section n'apparaît pas. */
+export const testimonials = [
+  { name: 'Nom du parent', role: "Parent d'élève · Primaire", text: "Remplacez ce texte par le témoignage réel d'un parent (2 à 3 phrases)." },
+  { name: "Nom de l'ancien élève", role: 'Ancien élève · Promotion 20XX', text: "Remplacez ce texte par le témoignage réel d'un ancien élève." },
+  { name: 'Nom du parent', role: "Parent d'élève · Jardin d'enfants", text: "Remplacez ce texte par le témoignage réel d'un parent." }
+]
