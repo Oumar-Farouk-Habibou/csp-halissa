@@ -6,8 +6,8 @@ export const school = {
   founderName: 'Mme Amadou Mamou',
   founderQuote:
     "Notre ambition est simple : offrir à chaque enfant les clés pour réussir, dans un cadre où il se sent aimé, respecté et encouragé à donner le meilleur de lui-même.",
-  address: 'Bobiel vers fenifoot, Niamey, Niger',
-  phone: '+227 97 71 20 60',
+  address: 'Bobiel, non loin de la FENIFOOT, Niamey, Niger',
+  phone: '+227 97 71 20 60 / 96 27 64 86 / 96 86 38 10 / 96 05 15 97',
   email: 'contact@csphalissa.com',
   hours: 'Lundi – Vendredi : 8h00 – 17h30',
   whatsapp: '22797712060'
@@ -81,7 +81,6 @@ export const journey = [
 ]
 
 export const gallery = [
-  { src: '/assets/img/photo-1.jpg', caption: "L'école et ses élèves", cls: 'w2 h2' },
   { src: '/assets/img/photo-2.jpg', caption: "Jardin d'enfants",      cls: '' },
   { src: '/assets/img/photo-3.jpg', caption: 'En classe',             cls: '' },
   { src: '/assets/img/photo-4.jpg', caption: 'Activités sportives',   cls: 'h2' },
@@ -134,78 +133,72 @@ export const anthem = {
   ]
 }
 
-/* Admission : pièces à fournir, frais de scolarité, modalités de paiement */
+/* Admission : tarifs et pièces à fournir (d'après la grille tarifaire officielle de l'école) */
 export const admission = {
   year: '2026-2027', // ← année scolaire
+  stepLabels: ["À l'inscription", 'Fin novembre', 'Fin décembre'],
   commonDocs: [
-    "Fiche d'inscription remplie et signée (remise par l'école)",
-    "Extrait d'acte de naissance (ou jugement supplétif) de l'élève",
-    "4 photos d'identité récentes",
-    "Photocopie de la pièce d'identité du parent ou tuteur"
+    'Deux (2) copies légalisées de l’acte de naissance',
+    'Deux (2) copies légalisées du certificat de nationalité',
+    '4 photos d’identité'
   ],
   cycles: {
     maternelle: {
-      docs: ['Carnet de vaccination à jour', "Certificat médical d'aptitude"],
-      fees: [
-        { label: "Frais d'inscription", amount: '00 000 FCFA' },     // ← à remplacer
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }      // ← à remplacer
-      ],
-      total: '000 000 FCFA'
+      docs: [],
+      levels: [
+        { name: "Jardin d'enfants", fee: 150000, full: true }
+      ]
     },
     primaire: {
       docs: [
-        "Certificat de scolarité ou bulletins de l'année précédente",
-        "Certificat de radiation (si l'élève vient d'une autre école)"
+        'Un (1) certificat de scolarité dûment signé et cacheté par l’école de provenance',
+        'Les bulletins de la dernière classe fréquentée'
       ],
-      fees: [
-        { label: "Frais d'inscription", amount: '00 000 FCFA' },
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }
-      ],
-      total: '000 000 FCFA'
+      levels: [
+        { name: 'Primaire', fee: 120000, steps: [60000, 30000, 30000] }
+      ]
     },
     college: {
       docs: [
-        "CFEPD (attestation ou diplôme) pour l'entrée en 6e",
-        "Bulletins de notes de l'année précédente",
-        'Certificat de radiation (en cas de transfert)',
-        'Décision de passage ou d’orientation'
+        'Un (1) certificat de scolarité dûment signé et cacheté par l’école de provenance',
+        'Les bulletins de la dernière classe fréquentée',
+        'Une (1) attestation d’admission au CFEPD pour les élèves de la 6ème'
       ],
-      fees: [
-        { label: "Frais d'inscription", amount: '00 000 FCFA' },
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }
-      ],
-      total: '000 000 FCFA'
+      levels: [
+        { name: '6ème', fee: 150000, steps: [75000, 37500, 37500] },
+        { name: '5ème', fee: 150000, steps: [75000, 37500, 37500] },
+        { name: '4ème', fee: 150000, steps: [75000, 37500, 37500] },
+        { name: '3ème', fee: 180000, steps: [90000, 45000, 45000] }
+      ]
     },
     lycee: {
       docs: [
-        "BEPC (attestation ou diplôme) pour l'entrée en 2nde",
-        'Relevés de notes ou bulletins de l’année précédente',
-        'Certificat de radiation (en cas de transfert)',
-        "Décision d'orientation"
+        'Un (1) certificat de scolarité dûment signé et cacheté par l’école de provenance',
+        'Les bulletins de la dernière classe fréquentée'
       ],
-      fees: [
-        { label: "Frais d'inscription", amount: '00 000 FCFA' },
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }
-      ],
-      total: '000 000 FCFA'
+      levels: [
+        { name: '2nde A et C', fee: 180000, steps: [90000, 45000, 45000] },
+        { name: '1ère A et D', fee: 180000, steps: [90000, 45000, 45000] },
+        { name: 'Tle A et D', fee: 250000, steps: [125000, 62500, 62500] }
+      ]
     }
   },
   canteen: {
     title: 'Cantine scolaire',
-    text: 'Frais de restauration scolaire.',
+    text: "Composée d'un goûter et d'un déjeuner.",
     prices: [
-      { label: 'Par mois', amount: '00 000 FCFA' },          // ← à remplacer
-      { label: 'Par trimestre', amount: '00 000 FCFA' },
-      { label: "Pour l'année", amount: '000 000 FCFA' }
+      { label: "Jardin d'enfants et Primaire", amount: '10 000 FCFA' },
+      { label: 'Collège et Lycée', amount: '15 000 FCFA' }
     ]
   },
+  notice: "Aucune forme de tenue ne sera acceptée en dehors de l'uniforme de l'école.",
   pdf: '/assets/docs/grille-tarifaire.pdf',
   payment: [
-    { emoji: '💵', title: 'Espèces', text: "Au secrétariat de l'école, contre reçu officiel." },
-    { emoji: '🏦', title: 'Virement bancaire', text: 'Banque : … · N° de compte : …' },                  // ← à adapter
-    { emoji: '🗓️', title: 'Paiement échelonné', text: 'Scolarité payable en plusieurs tranches, à convenir avec la direction.' }
+    { emoji: '💰', title: "50 % à l'inscription", text: "Paiement de 50 % des frais de scolarité à l'inscription." },
+    { emoji: '🗓️', title: 'Reliquat avant décembre', text: 'Le reliquat est à payer avant décembre.' },
+    { emoji: '⚠️', title: 'Aucun remboursement', text: 'Toute somme versée reste définitivement acquise (pas de remboursement).' }
   ],
-  note: "Montants et modalités donnés à titre indicatif pour l'année scolaire 2026-2027. Pour toute précision, contactez le secrétariat."
+  note: "Pour toute précision, contactez le secrétariat de l'école."
 }
 
 /* Témoignages : remplacer par de vrais avis (avec l'accord des personnes).
