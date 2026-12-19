@@ -3,13 +3,14 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-    "scripts": {
+  "scripts": {
     "images": "node scripts/optimize-images.mjs",
     "dev": "npm run images && vite",
     "build": "npm run images && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
     "vue": "^3.5.13"
   },
   "devDependencies": {

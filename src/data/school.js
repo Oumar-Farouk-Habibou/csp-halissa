@@ -32,21 +32,21 @@ export const cycles = [
     img: '/assets/img/photo-2.jpg'
   },
   {
-    id: 'primaire', name: 'Primaire', color: '#fca311', age: 'CI – CM2',
+    id: 'primaire', name: 'Primaire', color: '#f8c808', age: 'CI – CM2',
     title: 'Des fondations solides pour toute la scolarité',
     text: "Lecture, écriture, calcul et méthode : nous construisons les bases essentielles avec rigueur, dans une ambiance qui donne envie d'apprendre.",
     points: ['Maîtrise du français et des mathématiques', "Initiation aux sciences et à l'informatique", 'Suivi individualisé de chaque élève', "Préparation sereine à l'entrée au collège"],
     img: '/assets/img/photo-3.jpg'
   },
   {
-    id: 'college', name: 'Collège', color: '#1b998b', age: '6e – 3e',
+    id: 'college', name: 'Collège', color: '#1aa7e8', age: '6e – 3e',
     title: "Grandir, s'affirmer, se préparer",
     text: 'Un cycle clé pour acquérir méthode, autonomie et esprit critique, avec un encadrement pédagogique et éducatif structuré.',
     points: ['Programme complet et soutien scolaire', 'Discipline et valeurs citoyennes', 'Activités culturelles et sportives', 'Préparation aux examens de fin de cycle'],
     img: '/assets/img/photo-4.jpg'
   },
   {
-    id: 'lycee', name: 'Lycée', color: '#14213d', age: '2nde – Terminale',
+    id: 'lycee', name: 'Lycée', color: '#111111', age: '2nde – Terminale',
     title: "Viser le baccalauréat et l'après-bac",
     text: "Un accompagnement exigeant pour atteindre la réussite au baccalauréat et construire un projet d'études ambitieux.",
     points: ['Enseignants qualifiés et expérimentés', 'Évaluations régulières et suivi des résultats', 'Orientation et projet post-bac', "Culture de l'effort et du dépassement de soi"],
@@ -74,10 +74,10 @@ export const icons = {
 
 export const journey = [
   { age: '3 ans',  step: 'Les premiers pas',    text: "Entrée au jardin d'enfants : jeux, découvertes et premières amitiés.", color: '#9a6324' },
-  { age: '6 ans',  step: 'Les bases du savoir', text: "Au primaire, l'enfant apprend à lire, écrire, compter et réfléchir.",   color: '#fca311' },
-  { age: '11 ans', step: "L'affirmation",       text: 'Au collège, il gagne en autonomie, en méthode et en confiance.',        color: '#1b998b' },
-  { age: '15 ans', step: 'Le cap vers le bac',  text: "Au lycée, il se spécialise et prépare son avenir avec ambition.",       color: '#14213d' },
-  { age: '18 ans', step: "L'envol",             text: 'Bachelier, il poursuit ses études ou entre dans la vie active, prêt à réussir.', color: '#fca311' }
+  { age: '6 ans',  step: 'Les bases du savoir', text: "Au primaire, l'enfant apprend à lire, écrire, compter et réfléchir.",   color: '#f8c808' },
+  { age: '11 ans', step: "L'affirmation",       text: 'Au collège, il gagne en autonomie, en méthode et en confiance.',        color: '#1aa7e8' },
+  { age: '15 ans', step: 'Le cap vers le bac',  text: "Au lycée, il se spécialise et prépare son avenir avec ambition.",       color: '#111111' },
+  { age: '18 ans', step: "L'envol",             text: 'Bachelier, il poursuit ses études ou entre dans la vie active, prêt à réussir.', color: '#f8c808' }
 ]
 
 export const gallery = [
@@ -191,11 +191,12 @@ export const admission = {
       { label: 'Collège et Lycée', amount: '15 000 FCFA' }
     ]
   },
+  notice: "Aucune forme de tenue ne sera acceptée en dehors de l'uniforme de l'école.",
   pdf: '/assets/docs/grille-tarifaire.pdf',
   payment: [
-    { emoji: '💰', title: "50 % à l'inscription", text: "Paiement de 50 % des frais de scolarité à l'inscription." },
-    { emoji: '🗓️', title: 'Reliquat avant décembre', text: 'Le reliquat est à payer avant décembre.' },
-    { emoji: '⚠️', title: 'Aucun remboursement', text: 'Toute somme versée reste définitivement acquise (pas de remboursement).' }
+    { icon: "fa-solid fa-money-bill-wave", title: "50 % à l'inscription", text: "Paiement de 50 % des frais de scolarité à l'inscription." },
+    { icon: "fa-solid fa-calendar-days", title: 'Reliquat avant décembre', text: 'Le reliquat est à payer avant décembre.' },
+    { icon: "fa-solid fa-triangle-exclamation", title: 'Aucun remboursement', text: 'Toute somme versée reste définitivement acquise (pas de remboursement).' }
   ],
   note: "Pour toute précision, contactez le secrétariat de l'école."
 }
@@ -206,4 +207,23 @@ export const testimonials = [
   { name: 'Nom du parent', role: "Parent d'élève · Primaire", text: "Remplacez ce texte par le témoignage réel d'un parent (2 à 3 phrases)." },
   { name: "Nom de l'ancien élève", role: 'Ancien élève · Promotion 20XX', text: "Remplacez ce texte par le témoignage réel d'un ancien élève." },
   { name: 'Nom du parent', role: "Parent d'élève · Jardin d'enfants", text: "Remplacez ce texte par le témoignage réel d'un parent." }
+]
+
+export const agrements = [
+  {
+    cycle: 'Collège',
+    color: '#1aa7e8',
+    items: [
+      { label: 'Création', ref: '00084/MESS/R/T/SG/DGE/DL/DEBII/M/DEPRI', date: '08 juillet 2009' },
+      { label: 'Ouverture', ref: '00173/MESS/R/T/SG/DGE/DL/DEBII/M/DEPRI', date: '23 septembre 2009' }
+    ]
+  },
+  {
+    cycle: 'Primaire',
+    color: '#f8c808',
+    items: [
+      { label: 'Création', ref: '00112/MEN/SG/DGEB/DECBI', date: '27 août 2010' },
+      { label: 'Ouverture', ref: '00118/MEN/SG/DGEB/DECBI', date: '30 novembre 2010' }
+    ]
+  }
 ]

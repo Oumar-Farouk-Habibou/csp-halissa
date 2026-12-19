@@ -29,13 +29,13 @@ const fmt = (d) => d ? new Date(d).toLocaleDateString('fr-FR', { day: 'numeric',
       <div class="news-grid">
         <article v-for="(n, i) in sorted" :key="n.title + n.date" v-reveal class="news-card">
           <SmartImg v-if="n.image" class="news-img" :src="n.image" :alt="n.title" :label="n.title" />
-          <span class="tag" :style="{ background: n.color || '#2b8fd6' }">{{ n.tag }}</span>
+          <span class="tag" :style="{ background: n.color || '#1aa7e8' }">{{ n.tag }}</span>
           <span class="news-date">{{ fmt(n.date) }}</span>
           <h3>{{ n.title }}</h3>
           <p>{{ n.text }}</p>
           <div v-if="opened === i && n.content" class="news-full">{{ n.content }}</div>
           <button v-if="n.content" class="news-more" @click="opened = opened === i ? null : i">
-            {{ opened === i ? 'Réduire ↑' : 'Lire la suite →' }}
+            {{ opened === i ? 'Réduire' : 'Lire la suite' }} <i :class="opened === i ? 'fa-solid fa-arrow-up' : 'fa-solid fa-arrow-right'"></i>
           </button>
         </article>
       </div>

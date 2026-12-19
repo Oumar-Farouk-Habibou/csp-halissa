@@ -36,12 +36,12 @@ onMounted(async () => {
       <transition name="fade" mode="out-in">
         <div :key="cycle.id" class="adm-grid" :style="{ '--tc': cycle.color }">
           <div class="adm-card">
-            <h3><span class="adm-ico">📄</span>Pièces à fournir</h3>
+            <h3><span class="adm-ico"><i class="fa-solid fa-file-lines"></i></span>Pièces à fournir</h3>
             <ul class="doc-list"><li v-for="d in documents" :key="d">{{ d }}</li></ul>
           </div>
 
           <div class="adm-card">
-            <h3><span class="adm-ico">💰</span>Frais de scolarité</h3>
+            <h3><span class="adm-ico"><i class="fa-solid fa-money-bill-wave"></i></span>Frais de scolarité</h3>
             <div v-for="l in info.levels" :key="l.name" class="level">
               <div class="level-top"><span>{{ l.name }}</span><b>{{ fmt(l.fee) }}</b></div>
               <p v-if="l.full" class="level-full">Paiement intégral à l'inscription</p>
@@ -56,18 +56,20 @@ onMounted(async () => {
 
       <div v-reveal class="canteen">
         <div class="canteen-head">
-          <span class="adm-ico">🍽️</span>
+          <span class="adm-ico"><i class="fa-solid fa-utensils"></i></span>
           <div><h3>{{ admission.canteen.title }}</h3><p>{{ admission.canteen.text }}</p></div>
         </div>
         <ul class="canteen-list"><li v-for="c in admission.canteen.prices" :key="c.label"><span>{{ c.label }}</span><b>{{ c.amount }}</b></li></ul>
       </div>
 
-      <div v-if="hasPdf" class="adm-pdf"><a :href="admission.pdf" download class="btn btn-gold">⬇ Télécharger la grille tarifaire (PDF)</a></div>
+      <div v-reveal class="notice"><span><i class="fa-solid fa-user-tie"></i></span><p>{{ admission.notice }}</p></div>
+
+      <div v-if="hasPdf" class="adm-pdf"><a :href="admission.pdf" download class="btn btn-gold"><i class="fa-solid fa-download"></i> Télécharger la grille tarifaire (PDF)</a></div>
 
       <h3 v-reveal class="pay-title">Modalités de paiement</h3>
       <div class="pay-grid">
         <div v-for="p in admission.payment" :key="p.title" v-reveal class="pay-card">
-          <div class="c-ico">{{ p.emoji }}</div><h4>{{ p.title }}</h4><p>{{ p.text }}</p>
+          <div class="c-ico"><i :class="p.icon"></i></div><h4>{{ p.title }}</h4><p>{{ p.text }}</p>
         </div>
       </div>
       <p class="adm-note">{{ admission.note }}</p>
