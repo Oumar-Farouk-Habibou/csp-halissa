@@ -191,7 +191,6 @@ export const admission = {
       { label: 'Collège et Lycée', amount: '15 000 FCFA' }
     ]
   },
-  notice: "Aucune forme de tenue ne sera acceptée en dehors de l'uniforme de l'école.",
   pdf: '/assets/docs/grille-tarifaire.pdf',
   payment: [
     { icon: "fa-solid fa-money-bill-wave", title: "50 % à l'inscription", text: "Paiement de 50 % des frais de scolarité à l'inscription." },
