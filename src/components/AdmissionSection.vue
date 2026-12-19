@@ -62,8 +62,6 @@ onMounted(async () => {
         <ul class="canteen-list"><li v-for="c in admission.canteen.prices" :key="c.label"><span>{{ c.label }}</span><b>{{ c.amount }}</b></li></ul>
       </div>
 
-      <div v-reveal class="notice"><span>👔</span><p>{{ admission.notice }}</p></div>
-
       <div v-if="hasPdf" class="adm-pdf"><a :href="admission.pdf" download class="btn btn-gold">⬇ Télécharger la grille tarifaire (PDF)</a></div>
 
       <h3 v-reveal class="pay-title">Modalités de paiement</h3>
