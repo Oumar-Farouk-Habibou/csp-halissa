@@ -22,7 +22,7 @@ const years = computed(() => new Date().getFullYear() - school.founded)
       </div>
       <div v-reveal class="hero-visual">
         <div class="arch">
-          <SmartImg src="/assets/img/photo-1.jpg" alt="Élèves du CSP Halissa" label="Photo principale de l'école" />
+          <SmartImg src="/assets/img/photo-1.jpg" alt="Élèves du CSP Halissa" label="Photo principale de l'école" eager />
         </div>
       </div>
     </div>

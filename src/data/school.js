@@ -3,14 +3,14 @@
    ========================================================== */
 export const school = {
   founded: 2009,
-  founderName: 'Mme Amadou Mamou',            
+  founderName: 'Mme Amadou Mamou',
   founderQuote:
-    "Notre ambition est simple : offrir à chaque enfant les clés pour réussir, dans un cadre où il se sent aimé, respecté et encouragé à donner le meilleur de lui-même.", 
-  address: 'Bobiel vers fenifoot, Niamey, Niger',               
-  phone: '+227 97 71 20 60',                    
-  email: 'contact@csphalissa.com',                 
-  hours: 'Lundi – Vendredi : 8h00 – 17h30',          
-  whatsapp: '22797712060'                          
+    "Notre ambition est simple : offrir à chaque enfant les clés pour réussir, dans un cadre où il se sent aimé, respecté et encouragé à donner le meilleur de lui-même.",
+  address: 'Bobiel vers fenifoot, Niamey, Niger',
+  phone: '+227 97 71 20 60',
+  email: 'contact@csphalissa.com',
+  hours: 'Lundi – Vendredi : 8h00 – 17h30',
+  whatsapp: '22797712060'
 }
 
 export const navLinks = [
@@ -25,7 +25,7 @@ export const navLinks = [
 
 export const cycles = [
   {
-    id: 'maternelle', name: "Jardin d'enfants", color: '#fca311', age: '3 – 5 ans',
+    id: 'maternelle', name: "Jardin d'enfants", color: '#9a6324', age: '3 – 5 ans',
     title: 'Éveiller la curiosité, cultiver la confiance',
     text: "Un premier contact avec l'école dans un cadre chaleureux et sécurisant, où l'apprentissage passe par le jeu, la découverte et la parole.",
     points: ['Apprentissages par le jeu et les ateliers', 'Éveil du langage, des chiffres et des arts', 'Socialisation et autonomie', 'Encadrement attentif et bienveillant'],
@@ -73,7 +73,7 @@ export const icons = {
 }
 
 export const journey = [
-  { age: '3 ans',  step: 'Les premiers pas',    text: "Entrée au jardin d'enfants : jeux#9a6324', découvertes et premières amitiés.", color: '#fca311' },
+  { age: '3 ans',  step: 'Les premiers pas',    text: "Entrée au jardin d'enfants : jeux, découvertes et premières amitiés.", color: '#9a6324' },
   { age: '6 ans',  step: 'Les bases du savoir', text: "Au primaire, l'enfant apprend à lire, écrire, compter et réfléchir.",   color: '#fca311' },
   { age: '11 ans', step: "L'affirmation",       text: 'Au collège, il gagne en autonomie, en méthode et en confiance.',        color: '#1b998b' },
   { age: '15 ans', step: 'Le cap vers le bac',  text: "Au lycée, il se spécialise et prépare son avenir avec ambition.",       color: '#14213d' },
@@ -90,15 +90,11 @@ export const gallery = [
   { src: '/assets/img/photo-7.jpg', caption: 'Nos réussites',         cls: '' }
 ]
 
-export const news = [
-  { tag: 'Rentrée',   color: '#fca311', title: 'Inscriptions ouvertes pour la prochaine rentrée', text: "Les pré-inscriptions sont ouvertes pour tous les cycles, du jardin d'enfants au lycée." },
-  { tag: 'Événement', color: '#1b998b', title: 'Journées portes ouvertes', text: "Venez découvrir l'école, rencontrer l'équipe pédagogique et visiter nos classes." },
-  { tag: 'Réussite',  color: '#fca311', title: 'Félicitations à nos élèves', text: 'Retour sur les résultats et les belles réussites de nos élèves aux examens.' }
-]
-
+/* Hymne de l'école — pour ajouter l'audio : mettre hymne.mp3 dans public/assets/audio/ */
 export const anthem = {
   title: 'Hymne Halissa',
   author: 'Fati Mariko',
+  audio: '/assets/audio/hymne.mp3',
   stanzas: [
     [
       'Rana na takos wala ta bakoye alif doubou biyou da tara',
@@ -152,7 +148,7 @@ export const admission = {
       docs: ['Carnet de vaccination à jour', "Certificat médical d'aptitude"],
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },     // ← à remplacer
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },     // ← à remplacer
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }      // ← à remplacer
       ],
       total: '000 000 FCFA'
     },
@@ -163,7 +159,7 @@ export const admission = {
       ],
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }
       ],
       total: '000 000 FCFA'
     },
@@ -176,7 +172,7 @@ export const admission = {
       ],
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }
       ],
       total: '000 000 FCFA'
     },
@@ -189,14 +185,24 @@ export const admission = {
       ],
       fees: [
         { label: "Frais d'inscription", amount: '00 000 FCFA' },
-        { label: 'Scolarité annuelle', amount: '000 000 FCFA' },
+        { label: 'Scolarité annuelle', amount: '000 000 FCFA' }
       ],
       total: '000 000 FCFA'
     }
   },
+  canteen: {
+    title: 'Cantine scolaire',
+    text: 'Frais de restauration scolaire.',
+    prices: [
+      { label: 'Par mois', amount: '00 000 FCFA' },          // ← à remplacer
+      { label: 'Par trimestre', amount: '00 000 FCFA' },
+      { label: "Pour l'année", amount: '000 000 FCFA' }
+    ]
+  },
+  pdf: '/assets/docs/grille-tarifaire.pdf',
   payment: [
-    { emoji: '💵', title: 'Espèces', text: "Au secrétariat de l'école, contre reçu officiel." },          // ← à adapter
-    { emoji: '🏦', title: 'Virement bancaire', text: 'Banque : … · N° de compte : …' },                          // ← à adapter
+    { emoji: '💵', title: 'Espèces', text: "Au secrétariat de l'école, contre reçu officiel." },
+    { emoji: '🏦', title: 'Virement bancaire', text: 'Banque : … · N° de compte : …' },                  // ← à adapter
     { emoji: '🗓️', title: 'Paiement échelonné', text: 'Scolarité payable en plusieurs tranches, à convenir avec la direction.' }
   ],
   note: "Montants et modalités donnés à titre indicatif pour l'année scolaire 2026-2027. Pour toute précision, contactez le secrétariat."

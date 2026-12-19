@@ -344,3 +344,23 @@ blockquote { margin: 0 0 20px; padding-left: 22px; border-left: 4px solid var(--
 .avatar { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--gold); color: var(--navy); font-weight: 800; display: grid; place-items: center; font-size: 1.1rem; }
 @media (max-width: 980px) { .testi-grid { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) { .testi-grid { grid-template-columns: 1fr; } }
+
+/* Images modernes (picture) */
+.img-wrap picture { display: block; width: 100%; height: 100%; }
+
+/* Actualités dynamiques */
+.news-date { display: block; font-size: .8rem; font-weight: 700; color: var(--muted); margin-bottom: 8px; }
+.news-img { height: 180px; border-radius: 14px; overflow: hidden; margin-bottom: 18px; background: var(--navy); }
+.news-full { margin-top: 12px; font-size: .95rem; color: var(--ink); line-height: 1.7; }
+.news-more { background: none; border: 0; padding: 0; margin-top: 14px; font: inherit; font-weight: 800; font-size: .92rem; color: var(--coral); cursor: pointer; text-align: left; }
+
+/* Cantine et PDF */
+.canteen { display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: center; margin-top: 24px; background: var(--cream); border-radius: var(--radius); padding: clamp(22px, 3vw, 34px); border-left: 6px solid var(--gold); }
+.canteen-head { display: flex; align-items: center; gap: 16px; }
+.canteen-head h3 { margin: 0 0 4px; font-size: 1.3rem; }
+.canteen-head p { margin: 0; color: var(--muted); font-size: .93rem; }
+.canteen-list { display: flex; flex-wrap: wrap; gap: 14px; }
+.canteen-list li { background: #fff; border-radius: 14px; padding: 12px 18px; display: flex; flex-direction: column; text-align: center; font-size: .82rem; color: var(--muted); font-weight: 600; }
+.canteen-list b { color: var(--navy); font-size: 1.05rem; }
+.adm-pdf { text-align: center; margin-top: 36px; }
+@media (max-width: 980px) { .canteen { grid-template-columns: 1fr; } }

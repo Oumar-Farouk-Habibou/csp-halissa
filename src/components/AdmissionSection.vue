@@ -1,5 +1,5 @@
 <script setup>
-import { ref, computed } from 'vue'
+import { ref, computed, onMounted } from 'vue'
 import { cycles, admission } from '../data/school'
 import { form } from '../store'
 
@@ -7,6 +7,14 @@ const tab = ref(0)
 const cycle = computed(() => cycles[tab.value])
 const info = computed(() => admission.cycles[cycle.value.id])
 const documents = computed(() => [...admission.commonDocs, ...info.value.docs])
+
+const hasPdf = ref(false)
+onMounted(async () => {
+  try {
+    const r = await fetch(admission.pdf, { method: 'HEAD' })
+    hasPdf.value = r.ok && (r.headers.get('content-type') || '').includes('pdf')
+  } catch { hasPdf.value = false }
+})
 </script>
 
 <template>
@@ -36,13 +44,10 @@ const documents = computed(() => [...admission.commonDocs, ...info.value.docs])
               <li v-for="d in documents" :key="d">{{ d }}</li>
             </ul>
           </div>
-
           <div class="adm-card">
             <h3><span class="adm-ico">💰</span>Frais de scolarité</h3>
             <ul class="fee-list">
-              <li v-for="f in info.fees" :key="f.label">
-                <span>{{ f.label }}</span><b>{{ f.amount }}</b>
-              </li>
+              <li v-for="f in info.fees" :key="f.label"><span>{{ f.label }}</span><b>{{ f.amount }}</b></li>
             </ul>
             <div class="fee-total"><span>Total à prévoir</span><strong>{{ info.total }}</strong></div>
             <a href="#inscription" class="btn btn-navy block" @click="form.level = cycle.name">
@@ -51,6 +56,20 @@ const documents = computed(() => [...admission.commonDocs, ...info.value.docs])
           </div>
         </div>
       </transition>
+
+      <div v-reveal class="canteen">
+        <div class="canteen-head">
+          <span class="adm-ico">🍽️</span>
+          <div><h3>{{ admission.canteen.title }}</h3><p>{{ admission.canteen.text }}</p></div>
+        </div>
+        <ul class="canteen-list">
+          <li v-for="c in admission.canteen.prices" :key="c.label"><span>{{ c.label }}</span><b>{{ c.amount }}</b></li>
+        </ul>
+      </div>
+
+      <div v-if="hasPdf" class="adm-pdf">
+        <a :href="admission.pdf" download class="btn btn-gold">⬇ Télécharger la grille tarifaire (PDF)</a>
+      </div>
 
       <h3 v-reveal class="pay-title">Modalités de paiement</h3>
       <div class="pay-grid">

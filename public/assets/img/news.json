@@ -1,0 +1,25 @@
+[
+  {
+    "date": "2026-12-01",
+    "tag": "Rentrée",
+    "color": "#2b8fd6",
+    "title": "Inscriptions ouvertes pour la prochaine rentrée",
+    "text": "Les pré-inscriptions sont ouvertes pour tous les cycles, du jardin d'enfants au lycée.",
+    "content": "Texte complet de l'article (facultatif). Il s'affiche quand on clique sur « Lire la suite ».",
+    "image": ""
+  },
+  {
+    "date": "2026-11-20",
+    "tag": "Événement",
+    "color": "#1b5fa5",
+    "title": "Journées portes ouvertes",
+    "text": "Venez découvrir l'école, rencontrer l'équipe pédagogique et visiter nos classes."
+  },
+  {
+    "date": "2026-11-05",
+    "tag": "Réussite",
+    "color": "#f5b21b",
+    "title": "Félicitations à nos élèves",
+    "text": "Retour sur les résultats et les belles réussites de nos élèves aux examens."
+  }
+]
