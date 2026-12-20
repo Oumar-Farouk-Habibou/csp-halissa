@@ -226,3 +226,23 @@ export const agrements = [
     ]
   }
 ]
+export const recognitions = [
+  {
+    src: '/assets/img/attestation-ucmas.jpg',
+    caption: 'Attestation de remerciement — UCMAS Niger, 4 mai 2019',
+    from: 'UCMAS Niger',
+    title: 'Attestation de remerciement',
+    date: '4 mai 2019',
+    quote: "UCMAS Niger tient à vous témoigner toute sa gratitude et sa reconnaissance pour votre soutien moral et matériel dans l'exercice de ses activités dans votre prestigieux établissement.",
+    signed: 'Lawel Bouzou Ismaïl, Directeur'
+  },
+  {
+    src: '/assets/img/temoignage-prix-excellence.jpg',
+    caption: "Témoignage de satisfaction — Prix de l'Excellence et du Mérite 2019",
+    from: 'Ministère des Enseignements Secondaires · Fondation Guri Vie Meilleure',
+    title: 'Témoignage de satisfaction',
+    date: '2019',
+    quote: "Un élève de l'école a été sélectionné comme lauréat de la 9ème édition du Prix de l'Excellence et du Mérite 2019.",
+    signed: ''
+  }
+]

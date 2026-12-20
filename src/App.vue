@@ -15,6 +15,7 @@ import ContactSection from './components/ContactSection.vue'
 import AgrementsSection from './components/AgrementsSection.vue'
 import AppFooter from './components/AppFooter.vue'
 import WhatsAppButton from './components/WhatsAppButton.vue'
+import RecognitionSection from './components/RecognitionSection.vue'
 </script>
 
 <template>
@@ -29,6 +30,7 @@ import WhatsAppButton from './components/WhatsAppButton.vue'
     <JourneySection />
     <GallerySection />
     <NewsSection />
+    <RecognitionSection />
     <AdmissionSection />
     <SignupSection />
     <AgrementsSection />
