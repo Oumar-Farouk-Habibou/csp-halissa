@@ -2,6 +2,7 @@
 import { ref, onMounted, onBeforeUnmount } from 'vue'
 import SmartImg from './SmartImg.vue'
 import { navLinks } from '../data/school'
+import ThemeToggle from './ThemeToggle.vue'
 
 const scrolled = ref(false)
 const menuOpen = ref(false)
@@ -23,6 +24,7 @@ onBeforeUnmount(() => window.removeEventListener('scroll', onScroll))
         <a v-for="l in navLinks" :key="l.href" :href="l.href" @click="closeMenu">{{ l.label }}</a>
         <a href="#inscription" class="btn btn-gold nav-cta" @click="closeMenu">Inscrire mon enfant</a>
       </nav>
+      <ThemeToggle />
       <button class="burger" :class="{ open: menuOpen }" aria-label="Menu" @click="menuOpen = !menuOpen">
         <span></span><span></span><span></span>
       </button>

@@ -4,7 +4,7 @@ export default {
   plugins: process.env.NODE_ENV === 'production'
     ? [purgecss({
         content: ['./index.html', './src/**/*.{vue,js}'],
-        safelist: { standard: [/^fade-/, 'in', 'reveal'] },
+        safelist: { standard: [/^fade-/, 'in', 'reveal'], greedy: [/data-theme/] },
         keyframes: true
       })]
     : []
