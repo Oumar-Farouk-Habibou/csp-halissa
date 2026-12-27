@@ -13,28 +13,45 @@ import AdmissionSection from './components/AdmissionSection.vue'
 import SignupSection from './components/SignupSection.vue'
 import ContactSection from './components/ContactSection.vue'
 import AgrementsSection from './components/AgrementsSection.vue'
+import TestimonialsSection from './components/TestimonialsSection.vue'
+import RecognitionSection from './components/RecognitionSection.vue'
 import AppFooter from './components/AppFooter.vue'
 import WhatsAppButton from './components/WhatsAppButton.vue'
-import RecognitionSection from './components/RecognitionSection.vue'
+import { current } from './router'
 </script>
 
 <template>
   <AppHeader />
-  <main>
-    <HeroSection />
-    <MarqueeBand />
-    <FounderSection />
-    <CyclesSection />
-    <AnthemSection />
-    <ValuesSection />
-    <JourneySection />
-    <GallerySection />
-    <NewsSection />
-    <RecognitionSection />
-    <AdmissionSection />
-    <SignupSection />
-    <AgrementsSection />
-    <ContactSection />
+  <main :class="{ 'is-sub': current !== 'accueil' }">
+    <template v-if="current === 'accueil'">
+      <HeroSection />
+      <MarqueeBand />
+      <FounderSection />
+      <CyclesSection />
+      <AnthemSection />
+      <ValuesSection />
+      <JourneySection />
+      <TestimonialsSection />
+      <GallerySection />
+      <NewsSection />
+      <AdmissionSection />
+      <SignupSection />
+      <RecognitionSection />
+      <AgrementsSection />
+      <ContactSection />
+    </template>
+    <template v-else-if="current === 'ecole'">
+      <FounderSection />
+      <RecognitionSection />
+      <AgrementsSection />
+    </template>
+    <CyclesSection v-else-if="current === 'cycles'" />
+    <AnthemSection v-else-if="current === 'hymne'" />
+    <GallerySection v-else-if="current === 'galerie'" />
+    <NewsSection v-else-if="current === 'actualites'" />
+    <AdmissionSection v-else-if="current === 'admission'" />
+    <SignupSection v-else-if="current === 'inscription'" />
+    <ContactSection v-else-if="current === 'contact'" />
   </main>
   <AppFooter />
   <WhatsAppButton />

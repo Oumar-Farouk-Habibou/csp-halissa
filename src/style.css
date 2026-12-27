@@ -502,3 +502,8 @@ blockquote { margin: 0 0 20px; padding-left: 22px; border-left: 4px solid var(--
 /* Cartes simples : bordure neutre */
 [data-theme='dark'] .cycle-card, [data-theme='dark'] .anthem-box, [data-theme='dark'] .adm-card, [data-theme='dark'] .canteen,
 [data-theme='dark'] .agr-card, [data-theme='dark'] .hstat, [data-theme='dark'] .recog-card { border-color: var(--line); }
+
+/* ---------- Navigation par pages ---------- */
+.nav a.active:not(.btn)::after { width: 100%; }
+main.is-sub { min-height: 70vh; }
+main.is-sub > :first-child { padding-top: clamp(120px, 12vw, 150px); }
