@@ -7,6 +7,8 @@ export const school = {
   founderQuote:
     "Notre ambition est simple : offrir à chaque enfant les clés pour réussir, dans un cadre où il se sent aimé, respecté et encouragé à donner le meilleur de lui-même.",
   address: 'Bobiel, non loin de la FENIFOOT, Niamey, Niger',
+  // Lien Google Maps : pour un repère EXACT, ouvrir l'école sur Google Maps > Partager > Copier le lien, et le coller ici
+  mapsUrl: 'https://www.google.com/maps/place/Complexe+Scolaire+Priv%C3%A9+Halissa/@13.563811,2.0942511,17z/data=!4m6!3m5!1s0x11da9f916265d7b1:0x9bf0172e4c75bc5e!8m2!3d13.563811!4d2.096826!16s%2Fg%2F11h4tbmpsb?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D' + encodeURIComponent('Complexe Scolaire Privé Halissa, Bobiel, Niamey, Niger'),
   phone: '+227 97 71 20 60 / 96 27 64 86 / 96 86 38 10 / 96 05 15 97',
   email: 'contact@csphalissa.com',
   hours: 'Lundi – Vendredi : 8h00 – 17h30',
