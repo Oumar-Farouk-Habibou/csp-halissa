@@ -33,7 +33,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey))
             <small>{{ r.date }} · {{ r.from }}</small>
             <h3>{{ r.title }}</h3>
             <p>« {{ r.quote }} »</p>
-            <em v-if="r.signed">— {{ r.signed }}</em>
           </div>
         </article>
       </div>
