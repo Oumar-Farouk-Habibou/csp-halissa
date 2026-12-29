@@ -8,7 +8,8 @@
   --gold: #f8c808;
   --coral: #1aa7e8;
   --teal: #1aa7e8;
-  --cream: #fff8da;
+  --cream: #fbf5e6;
+  --card-cream: #fffcf0;
   --paper: #ffffff;
   --ink: #1a1a1a;
   --muted: #5f6368;
@@ -277,7 +278,7 @@ blockquote { margin: 0 0 20px; padding-left: 22px; border-left: 4px solid var(--
 
 /* ---------- Hymne ---------- */
 .anthem { background: linear-gradient(180deg, var(--cream), #fff); position: relative; overflow: hidden; }
-.anthem::before { content: '\f001'; font-weight:900; position: absolute; right: 6%; top: 40px; font-size: 16rem; line-height: 1; color: var(--gold); opacity: .12; font-family:'Font Awesome 7 Free'; pointer-events: none; }
+.anthem::before { content: '\f001'; font-weight:900; position: absolute; right: 6%; top: 40px; font-size: 16rem; line-height: 1; color: var(--gold); opacity: .06; font-family:'Font Awesome 7 Free'; pointer-events: none; }
 .anthem-box { position: relative; max-width: 820px; margin: 0 auto; background: #fff; border-radius: 28px; padding: clamp(28px, 5vw, 60px); box-shadow: var(--shadow); border: 1px solid rgba(17, 17, 17, .08); text-align: center; }
 .anthem-player { margin: 0 auto 36px; max-width: 460px; }
 .anthem-player audio { width: 100%; }
@@ -426,6 +427,7 @@ blockquote { margin: 0 0 20px; padding-left: 22px; border-left: 4px solid var(--
    ========================================================== */
 [data-theme='dark'] {
   color-scheme: dark;
+  --card-cream: #1b2029;
   --paper: #0e1014;
   --cream: #151922;
   --surface: #1b2029;
@@ -507,3 +509,43 @@ blockquote { margin: 0 0 20px; padding-left: 22px; border-left: 4px solid var(--
 .nav a.active:not(.btn)::after { width: 100%; }
 main.is-sub { min-height: 70vh; }
 main.is-sub > :first-child { padding-top: clamp(120px, 12vw, 150px); }
+
+/* ==========================================================
+   Ajustements couleurs
+   ========================================================== */
+/* Page d'accueil : suppression du tiret jaune sous « potentiel » */
+.hero h1 em::after { display: none; }
+
+/* Actualités : bleu clair du tag « Rentrée » partout */
+:root { --news: #2b8fd6; }
+.news .tag { background: var(--news) !important; color: #fff; }
+.news-more, .news-card a { color: var(--news); }
+
+/* Nos cycles : couleur du cycle Primaire partout (sauf le bouton d'inscription) */
+.cycles .cycle-card, .cycles .tabs button { --tc: #f8c808 !important; }
+.cycles .tabs button.active { color: #111; }
+.cycles .tabs button.active .dot { background: #111; }
+.cycles .age { color: #111; }
+.cycles .cycle-body li::before { color: #111; }
+
+/* Parcours d'un élève : couleur de « 6 ans » partout, cartes inchangées */
+.journey .t-dot { background: #f8c808 !important; }
+.journey .t-age { color: #f8c808 !important; }
+
+/* Admission : noir (comme le Lycée) pour onglets et puces rondes ; cartes inchangées */
+.admission .adm-grid, .admission .tabs button { --tc: var(--navy) !important; }
+.admission .tabs button.active { color: var(--paper); }
+.admission .tabs button.active .dot { background: var(--paper); }
+.admission .doc-list li::before { color: var(--paper); }
+/* Icônes Font Awesome : elles gardent leur couleur (jaune) */
+.admission .adm-ico i, .admission .c-ico i, .admission .notice span, .admission .notice i { color: var(--gold); }
+
+/* Reconnaissance officielle (agréments) : même bleu partout */
+.agr .agr-card { --tc: var(--coral) !important; }
+.agr .agr-card h3 i, .agr .agr-label { color: var(--coral); }
+
+/* ---------- Couleurs d'après la maquette : fond crème + cartes crème clair ---------- */
+.adm-card, .c-card, .canteen, .recog-card, .t-card { background: var(--card-cream); }
+.journey { background: var(--cream); }
+.timeline::before { background: #ebdfc4; width: 3px; box-shadow: none; }
+.journey .t-dot { background: #ebdfc4 !important; box-shadow: 0 0 0 3px rgba(17, 17, 17, .06); }
