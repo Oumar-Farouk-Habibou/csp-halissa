@@ -549,3 +549,19 @@ main.is-sub > :first-child { padding-top: clamp(120px, 12vw, 150px); }
 .journey { background: var(--cream); }
 .timeline::before { background: #ebdfc4; width: 3px; box-shadow: none; }
 .journey .t-dot { background: #ebdfc4 !important; box-shadow: 0 0 0 3px rgba(17, 17, 17, .06); }
+
+/* ---------- Noir doux (#3b3b3b) : boutons, onglets et puces rondes (mode clair) ---------- */
+html:not([data-theme='dark']) .btn-navy, html:not([data-theme='dark']) .burger { background: #3b3b3b; }
+html:not([data-theme='dark']) .btn-ghost { border-color: #3b3b3b; color: #3b3b3b; }
+html:not([data-theme='dark']) .btn-ghost:hover { background: #3b3b3b; color: #fff; }
+html:not([data-theme='dark']) .admission .tabs button { --tc: #3b3b3b !important; }
+
+/* Dans les cartes : noir plus doux */
+html:not([data-theme='dark']) .admission .adm-grid { --tc: #3b3b3b !important; }
+html:not([data-theme='dark']) .fee-total { background: #333; }
+html:not([data-theme='dark']) .adm-card h3, html:not([data-theme='dark']) .adm-card .level-top b, html:not([data-theme='dark']) .fee-list li b,
+html:not([data-theme='dark']) .steps b, html:not([data-theme='dark']) .canteen-head h3, html:not([data-theme='dark']) .canteen-list b,
+html:not([data-theme='dark']) .c-card h4, html:not([data-theme='dark']) .pay-card h4, html:not([data-theme='dark']) .news-card h3,
+html:not([data-theme='dark']) .t-card h4, html:not([data-theme='dark']) .recog-body h3, html:not([data-theme='dark']) .agr-card h3,
+html:not([data-theme='dark']) .agr-item code, html:not([data-theme='dark']) .cycle-body h3, html:not([data-theme='dark']) .hstat b,
+html:not([data-theme='dark']) .cycle-body li { color: #3b3b3b; }
