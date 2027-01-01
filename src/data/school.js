@@ -205,9 +205,9 @@ export const admission = {
 /* Témoignages : remplacer par de vrais avis (avec l'accord des personnes).
    Liste vide [] = la section n'apparaît pas. */
 export const testimonials = [
-  { name: 'Nom du parent', role: "Parent d'élève · Primaire", text: "Remplacez ce texte par le témoignage réel d'un parent (2 à 3 phrases)." },
-  { name: "Nom de l'ancien élève", role: 'Ancien élève · Promotion 20XX', text: "Remplacez ce texte par le témoignage réel d'un ancien élève." },
-  { name: 'Nom du parent', role: "Parent d'élève · Jardin d'enfants", text: "Remplacez ce texte par le témoignage réel d'un parent." }
+  { name: 'Oumarou Abdoul Razak', role: "Parent d'élève · Primaire", text: "Ce qui m’a convaincu, c’est la discipline et l’attention portée à chaque enfant. Mon fils est content d’aller à l’école." },
+  { name: "Sabo Hassan Soukraz", role: 'Ancien élève · Promotion 20XX', text: "Le lycée m'a bien préparé au bac, et je garde de bons souvenirs de l'école." },
+  { name: 'Mme ismael Naïma', role: "Parent d'élève · Jardin d'enfants", text: "Mon fils est au jardin d'enfants depuis la rentrée. Il a pris confiance en lui et il me raconte chaque soir ce qu'il a appris. Les maîtresses sont patientes et attentives." }
 ]
 
 export const agrements = [
